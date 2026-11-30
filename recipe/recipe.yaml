@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.12.12"
+  version: "0.12.13"
 
 package:
   name: orbax-checkpoint
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/orbax-checkpoint/orbax_checkpoint-${{ version }}.tar.gz
-  sha256: ab81b455ec03d3a89eff88b35d4b0cc4d5d3a65ceef311a37ba9f752510555bb
+  sha256: 82cb943f0ccf900baa6cdd5c9d4bcdb5734ee8bc8da8c853df9e815b86cde81b
 
 build:
   number: 0
